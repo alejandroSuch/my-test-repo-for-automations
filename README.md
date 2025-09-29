@@ -1,1 +1,3 @@
-# my-test-repo-for-automations
+# Welcome to my repo!
+
+I'm going to use it to test automations
