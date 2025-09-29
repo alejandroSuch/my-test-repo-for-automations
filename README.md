@@ -1,1 +1,1 @@
-# my-test-repo-for-automations
+# my test repo for automations
